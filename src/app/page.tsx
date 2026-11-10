@@ -4,56 +4,56 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, type Variants } from 'framer-motion';
 
 // Replace base Cloudinary folder path with your cloud account details
-const CLOUDINARY_BASE = "https://res.cloudinary.com/daxjf0uyj/image/upload/v1786991384/";
+const CLOUDINARY_BASE = "https://media.bromen.id/static/reseller/";
 
 const LandingPage: React.FC = () => {
   const products = [
     {
       id: 1,
       name: "Meteorite Brightening",
-      image: `${CLOUDINARY_BASE}/04._FW_Meteorite_ympzyu.png`,
+      image: `${CLOUDINARY_BASE}/fw_meteorite.webp`,
       desc: "Menggunakan partikel Meteorite asli untuk mengangkat sel kulit mati dan mencerahkan wajah kusam dalam sekejap."
     },
     {
       id: 2,
       name: "Oil Control Facial",
-      image: `${CLOUDINARY_BASE}/05._FW_Oil_cky7ps.png`,
+      image: `${CLOUDINARY_BASE}/fw_oil.webp`,
       desc: "Diformulasikan khusus untuk kulit berminyak, menjaga wajah tetap matte dan bebas kilap hingga 12 jam."
     },
     {
       id: 3,
       name: "Acne Fight Expert",
-      image: `${CLOUDINARY_BASE}/06._FW_Acne_ivkw7c.png`,
+      image: `${CLOUDINARY_BASE}/fw_acne.webp`,
       desc: "Solusi cepat mengempeskan jerawat dan meredakan kemerahan dengan kandungan anti-bakteri yang aman di kulit."
     },
     {
       id: 4,
       name: "Everest Cool Facewash",
-      image: `${CLOUDINARY_BASE}/07._FW_Everest_mancyx.png`,
+      image: `${CLOUDINARY_BASE}/fw_everest.webp`,
       desc: "Sensasi dingin es dari puncak Everest yang menyegarkan pori-pori dan memberikan energi instan pada wajah."
     },
     {
       id: 5,
       name: "Brightening Serum",
-      image: `${CLOUDINARY_BASE}/08._Bright_Serum_pvdltn.png`,
+      image: `${CLOUDINARY_BASE}/bright_serum.webp`,
       desc: "Konsentrat aktif yang masuk ke lapisan kulit terdalam untuk memudarkan noda hitam dan bekas jerawat secara efektif."
     },
     {
       id: 6,
       name: "Ceramide Moisturizer",
-      image: `${CLOUDINARY_BASE}/09._Moist_kcdjq0.png`,
+      image: `${CLOUDINARY_BASE}/moist.webp`,
       desc: "Mengunci kelembapan dan memperbaiki skin barrier yang rusak, membuat kulit lebih kenyal dan sehat terlindungi."
     },
     {
       id: 7,
       name: "Brigthening Soap",
-      image: `${CLOUDINARY_BASE}/10._B_Soap_pi6hdp.png`,
+      image: `${CLOUDINARY_BASE}/soap.webp`,
       desc: "Sabun batang charcoal dengan formula brightening yang praktis digunakan untuk wajah maupun seluruh tubuh."
     },
     {
       id: 8,
       name: "Armor Shield Sunscreen",
-      image: `${CLOUDINARY_BASE}/11._SunScreen_ojjprh.png`,
+      image: `${CLOUDINARY_BASE}/sunscreen.webp`,
       desc: "Perlindungan maksimal SPF 50 dari sinar UV dan polusi udara, tanpa meninggalkan rasa lengket atau white-cast."
     }
   ];
@@ -67,26 +67,26 @@ const LandingPage: React.FC = () => {
   const partners = [
     { 
       id: 1, 
-      mainSrc: `${CLOUDINARY_BASE}/Mirose_Beauty_aevh4f.jpg`,
-      thumbSrc: `${CLOUDINARY_BASE}/Mirose_Beauty_aevh4f.jpg`, 
-      logoSrc: `${CLOUDINARY_BASE}/mirose-beauty_gt2fua.png`,
+      mainSrc: `${CLOUDINARY_BASE}/store_mirose.jpg`,
+      thumbSrc: `${CLOUDINARY_BASE}/store_mirose.jpg`, 
+      logoSrc: `${CLOUDINARY_BASE}/logo_mirose.webp`,
       name: "Mirose Beauty", 
       title: "Jaringan Perawatan Kecantikan Premium",
       subtitle: "Diposisikan secara strategis di lingkungan retail kecantikan khusus. Mirose Beauty memberikan ruang kepercayaan tinggi bagi lini skincare premium Bromen, menjangkau pelanggan yang mencari solusi perawatan diri profesional.", 
     },
     { 
       id: 2, 
-      mainSrc: `${CLOUDINARY_BASE}/Palapa_-_Letjen_Suprapto_pkk6ok.jpg`, 
-      thumbSrc: `${CLOUDINARY_BASE}/Palapa_-_Letjen_Suprapto_pkk6ok.jpg`, 
-      logoSrc: `${CLOUDINARY_BASE}/palapa-toserba-logo_nf7jtj.jpg`,
+      mainSrc: `${CLOUDINARY_BASE}/store_palapa.jpg`, 
+      thumbSrc: `${CLOUDINARY_BASE}/store_palapa.jpg`, 
+      logoSrc: `${CLOUDINARY_BASE}/store_palapa.jpg`,
       name: "Palapa Toserba", 
       title: "Dominasi Pasar Retail Skala Besar",
       subtitle: "Memanfaatkan traffic harian yang sangat tinggi di salah satu pusat perbelanjaan ikonik Surabaya. Produk Bromen ditempatkan di area grooming utama untuk menangkap peluang pembelian impulsif dari pria modern.", 
     },
     { 
       id: 3, 
-      mainSrc: `${CLOUDINARY_BASE}/Vanilla_ofklpq.jpg`, 
-      thumbSrc: `${CLOUDINARY_BASE}/Vanilla_ofklpq.jpg`, 
+      mainSrc: `${CLOUDINARY_BASE}/store_vanilla.jpg`, 
+      thumbSrc: `${CLOUDINARY_BASE}/store_vanilla.jpg`, 
       logoSrc: `${CLOUDINARY_BASE}/vanilla-logo.png`, 
       name: "Vanilla Toserba", 
       title: "Pusat Konsumen Gaya Hidup",
@@ -94,9 +94,9 @@ const LandingPage: React.FC = () => {
     },
     { 
       id: 4, 
-      mainSrc: `${CLOUDINARY_BASE}/Sakinah_2_uc7xou.jpg`, 
-      thumbSrc: `${CLOUDINARY_BASE}/Sakinah_2_uc7xou.jpg`,
-      logoSrc: `${CLOUDINARY_BASE}/sakinah-logo_qmzgmi.png`,
+      mainSrc: `${CLOUDINARY_BASE}/store_sakinah.jpg`, 
+      thumbSrc: `${CLOUDINARY_BASE}/store_sakinah.jpg`,
+      logoSrc: `${CLOUDINARY_BASE}/logo_sakinah.webp`,
       name: "Sakinah Supermarket", 
       title: "Kemitraan Kepercayaan Komunitas",
       subtitle: "Terintegrasi dalam rutinitas belanja kepercayaan masyarakat lokal. Kehadiran Sakinah yang kuat memungkinkan Bromen membangun loyalitas brand jangka panjang di kalangan konsumen pria yang peduli kesehatan kulit.", 
@@ -182,7 +182,7 @@ const LandingPage: React.FC = () => {
           className="md:w-1/2 mt-12 md:mt-0 flex justify-center lg:justify-end"
         >
           <img 
-            src={`${CLOUDINARY_BASE}/02._all_product_2_hkenve.png`}
+            src={`${CLOUDINARY_BASE}/all_product_2.webp`}
             onError={(e) => {
               // Fallback placeholder while Cloudinary URL is being setup
               e.currentTarget.src = "https://placehold.co/600x500/001D4A/FFF?text=Bromen+Products";
@@ -216,7 +216,7 @@ const LandingPage: React.FC = () => {
             className="flex flex-col items-center group"
           >
             <div className="w-24 h-24 mb-8 p-4 bg-blue-500/10 rounded-2xl border border-blue-400/20 group-hover:border-blue-400 transition-colors">
-              <img src={`${CLOUDINARY_BASE}/16._Trend_Icon_zbv9mu.png`} alt="Trend" className="w-full h-full object-contain" />
+              <img src={`${CLOUDINARY_BASE}/icon_trend.png`} alt="Trend" className="w-full h-full object-contain" />
             </div>
             <h3 className="text-xl font-bold mb-4">Tren Pasar Menjanjikan</h3>
             <p className="text-gray-400 leading-relaxed">
@@ -232,7 +232,7 @@ const LandingPage: React.FC = () => {
             className="flex flex-col items-center group"
           >
             <div className="w-24 h-24 mb-8 p-4 bg-blue-500/10 rounded-2xl border border-blue-400/20 group-hover:border-blue-400 transition-colors">
-              <img src={`${CLOUDINARY_BASE}/17._Community_Icon_wm3iad.png`} alt="Community" className="w-full h-full object-contain" />
+              <img src={`${CLOUDINARY_BASE}/icon_community.png`} alt="Community" className="w-full h-full object-contain" />
             </div>
             <h3 className="text-xl font-bold mb-4">Komunitas Solid</h3>
             <p className="text-gray-400 leading-relaxed">
@@ -248,7 +248,7 @@ const LandingPage: React.FC = () => {
             className="flex flex-col items-center group"
           >
             <div className="w-24 h-24 mb-8 p-4 bg-blue-500/10 rounded-2xl border border-blue-400/20 group-hover:border-blue-400 transition-colors">
-              <img src={`${CLOUDINARY_BASE}/18._Retention_Icon_mtvp7n.png`} alt="Retention" className="w-full h-full object-contain" />
+              <img src={`${CLOUDINARY_BASE}/icon_retention.png`} alt="Retention" className="w-full h-full object-contain" />
             </div>
             <h3 className="text-xl font-bold mb-4">Retensi Pelanggan Tinggi</h3>
             <p className="text-gray-400 leading-relaxed">
@@ -422,10 +422,10 @@ const LandingPage: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl mx-auto">
           {[
-            { name: "Starter Pack", img: `${CLOUDINARY_BASE}/12._Starter_Pack_rjrt7m.png` },
-            { name: "Grooming Pack", img: `${CLOUDINARY_BASE}/13._Grooming_Pack_mdqotf.png` },
-            { name: "Barber Pack", img: `${CLOUDINARY_BASE}/14._Barber_Pack_e5upjb.png` },
-            { name: "Clean Pack", img: `${CLOUDINARY_BASE}/15._Clean_Pack_vpbsbt.png` },
+            { name: "Starter Pack", img: `${CLOUDINARY_BASE}/pack_starter.webp` },
+            { name: "Grooming Pack", img: `${CLOUDINARY_BASE}/pack_grooming.webp` },
+            { name: "Barber Pack", img: `${CLOUDINARY_BASE}/pack_barber.webp` },
+            { name: "Clean Pack", img: `${CLOUDINARY_BASE}/pack_clean.webp` },
           ].map((pack, index) => (
             <div 
               key={index} 
@@ -469,7 +469,7 @@ const LandingPage: React.FC = () => {
 
           <div className="relative mb-10 group">
             <img 
-              src={`${CLOUDINARY_BASE}/03._all_product_3_cwklcb.png`} 
+              src={`${CLOUDINARY_BASE}/all_product_3.webp`} 
               alt="All Products" 
               className="mx-auto max-h-[40vh] md:max-h-[50vh] w-auto object-contain drop-shadow-[0_35px_60px_rgba(0,0,0,0.5)] transition-transform duration-700 group-hover:scale-105" 
             />

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 // Replace with your actual Cloudinary image URL (PNG, SVG, or ICO)
-const CLOUDINARY_FAVICON_URL = "https://res.cloudinary.com/daxjf0uyj/image/upload/v1786992624/LOGO_BROMEN_zt81ez.png";
+const CLOUDINARY_FAVICON_URL = "https://media.bromen.id/static/reseller/favicon.png";
 
 export const metadata: Metadata = {
   title: "Bromen Reseller 2026",
